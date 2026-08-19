@@ -13,7 +13,7 @@ from application.core.logging_config import setup_logging
 setup_logging()
 
 from application.api import api  # noqa: E402
-from application.api.answer import answer  # noqa: E402
+from application.api.answer import answer as answer_bp  # noqa: E402
 from application.api.internal.routes import internal  # noqa: E402
 from application.api.user.routes import user  # noqa: E402
 from application.api.connector.routes import connector  # noqa: E402
@@ -29,7 +29,7 @@ dotenv.load_dotenv()
 
 app = Flask(__name__)
 app.register_blueprint(user)
-app.register_blueprint(answer)
+app.register_blueprint(answer_bp)
 app.register_blueprint(internal)
 app.register_blueprint(connector)
 app.config.update(
