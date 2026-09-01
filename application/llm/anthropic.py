@@ -54,7 +54,7 @@ class AnthropicLLM(BaseLLM):
         stream_response = self.anthropic.completions.create(
             model=model,
             prompt=f"{self.HUMAN_PROMPT} {prompt}{self.AI_PROMPT}",
-            max_tokens_to_sample=max_tokens,
+            max_tokens=max_tokens,
             stream=True,
         )
 
