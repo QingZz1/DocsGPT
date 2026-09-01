@@ -324,6 +324,7 @@ class TestCompleteStreamMethod:
                     conversation_id=None,
                     user_api_key=None,
                     decoded_token=decoded_token,
+                    retriever=mock_retriever,
                     should_save_conversation=False,
                 )
             )
@@ -356,10 +357,10 @@ class TestCompleteStreamMethod:
                 resource.complete_stream(
                     question="Test?",
                     agent=mock_agent,
-                    retriever=mock_retriever,
                     conversation_id=None,
                     user_api_key=None,
                     decoded_token=decoded_token,
+                    retriever=mock_retriever,
                     should_save_conversation=False,
                 )
             )
@@ -386,10 +387,10 @@ class TestCompleteStreamMethod:
                 resource.complete_stream(
                     question="Test?",
                     agent=mock_agent,
-                    retriever=mock_retriever,
                     conversation_id=None,
                     user_api_key=None,
                     decoded_token=decoded_token,
+                    retriever=mock_retriever,
                     should_save_conversation=False,
                 )
             )
@@ -423,10 +424,10 @@ class TestCompleteStreamMethod:
                     resource.complete_stream(
                         question="Test?",
                         agent=mock_agent,
-                        retriever=mock_retriever,
                         conversation_id=None,
                         user_api_key=None,
                         decoded_token=decoded_token,
+                        retriever=mock_retriever,
                         should_save_conversation=True,
                     )
                 )
