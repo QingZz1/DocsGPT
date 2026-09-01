@@ -1,6 +1,7 @@
 import base64
 import sys
 from types import ModuleType, SimpleNamespace
+from unittest.mock import patch, MagicMock
 
 from application.tts.elevenlabs import ElevenlabsTTS
 
