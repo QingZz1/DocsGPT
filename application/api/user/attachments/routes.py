@@ -8,10 +8,10 @@ from flask_restx import fields, Namespace, Resource
 
 from application.api import api
 from application.api.user.base import agents_collection, storage
-from application.api.user.tasks import store_attachment
+from application.api.user.tasks import create_attachment_task
 from application.core.settings import settings
 from application.tts.tts_creator import TTSCreator
-from application.utils import safe_filename
+from application.utils import safe_filename, generate_unique_filename
 
 
 attachments_ns = Namespace(
