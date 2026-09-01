@@ -59,6 +59,7 @@ class AnswerResource(Resource, BaseAnswerResource):
 
     @api.expect(answer_model)
     @api.doc(description="Provide a response based on the question and retriever")
+    @api.marshal_list_with(answer_model, code=200)
     def post(self):
         data = request.get_json()
         if error := self.validate_request(data):
