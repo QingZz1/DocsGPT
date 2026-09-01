@@ -129,7 +129,7 @@ class BaseAgent(ABC):
                 "function": {
                     "name": f"{action['name']}_{tool_id}",
                     "description": action["description"],
-                    "parameters": self._build_tool_parameters(action),
+                    "parameters": self._build_tool_parameters(action, gpt_model),
                 },
             }
             for tool_id, tool in tools_dict.items()
