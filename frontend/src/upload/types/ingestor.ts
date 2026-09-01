@@ -9,7 +9,7 @@ export interface IngestorConfig {
 export type IngestorFormData = {
   name: string;
   user: string;
-  source: IngestorType;
+  source: string;
   data: string;
 };
 
