@@ -415,7 +415,7 @@ class StreamProcessor:
             if not user_tools:
                 return None
 
-            tools_data = {}
+            tools_data = {}  # noqa: RUF017
 
             for tool_doc in user_tools:
                 tool_name = tool_doc.get("name")
